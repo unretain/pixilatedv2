@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install:*)",
+      "Bash(npm run dev:*)",
+      "WebFetch(domain:pixilated.fun)",
+      "Bash(git init:*)",
+      "Bash(git commit:*)",
+      "Bash(dir:*)"
+    ]
+  }
+}
