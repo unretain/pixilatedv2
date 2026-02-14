@@ -88,8 +88,12 @@ export default function Home() {
             PIXILATED
           </h1>
 
-          <p className="text-white/60 text-xl md:text-2xl mt-4 mb-12 font-mono tracking-wide">
+          <p className="text-white/60 text-xl md:text-2xl mt-4 mb-8 font-mono tracking-wide">
             place pixels. burn tokens.
+          </p>
+
+          <p className="text-white/40 text-xs md:text-sm mb-12 font-mono">
+            CA: 8qDiZC1fzfR9iMBMYrco3u8yLEaKUs4Ymi1GhRMVpump
           </p>
 
           <Link
