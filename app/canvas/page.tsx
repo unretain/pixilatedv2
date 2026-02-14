@@ -225,7 +225,7 @@ export default function CanvasPage() {
         {/* Wallet Button */}
         <button
           onClick={() => setShowWallet(!showWallet)}
-          className="bg-white border-4 border-black px-4 py-3 font-mono flex items-center gap-2 hover:bg-black hover:text-white transition-all"
+          className="bg-white border-4 border-black px-4 py-3 font-mono text-black flex items-center gap-2 hover:bg-black hover:text-white transition-all"
           style={{ boxShadow: '4px 4px 0 #000' }}
         >
           <span className="font-bold">{balance.toFixed(0)}</span>
@@ -233,14 +233,14 @@ export default function CanvasPage() {
         </button>
 
         <div
-          className="bg-white border-4 border-black px-4 py-3 font-mono flex items-center gap-2"
+          className="bg-white border-4 border-black px-4 py-3 font-mono text-black flex items-center gap-2"
           style={{ boxShadow: '4px 4px 0 #000' }}
         >
           <span className="w-3 h-3 bg-green-500 rounded-full animate-pulse" />
           <span className="font-bold">{online}</span>
         </div>
         <div
-          className="bg-white border-4 border-black px-4 py-3 font-mono flex items-center gap-2"
+          className="bg-white border-4 border-black px-4 py-3 font-mono text-black flex items-center gap-2"
           style={{ boxShadow: '4px 4px 0 #000' }}
         >
           <button onClick={() => setZoom(z => Math.max(1, z - 1))} className="hover:text-red-500 font-bold">−</button>
@@ -331,7 +331,7 @@ export default function CanvasPage() {
       {/* Coordinates on hover */}
       {hover && (
         <div
-          className="fixed top-20 left-1/2 -translate-x-1/2 z-20 bg-white border-4 border-black px-4 py-2 font-mono"
+          className="fixed top-20 left-1/2 -translate-x-1/2 z-20 bg-white border-4 border-black px-4 py-2 font-mono text-black"
           style={{ boxShadow: '4px 4px 0 #000' }}
         >
           ({hover.x}, {hover.y})

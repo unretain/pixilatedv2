@@ -8,9 +8,9 @@ import bs58 from 'bs58';
 const WALLET_KEY = 'pixilated-wallet';
 const RPC_URL = 'https://api.mainnet-beta.solana.com'; // Change to devnet for testing
 
-// PLACEHOLDER - Replace with actual token mint address
-const TOKEN_MINT = new PublicKey('11111111111111111111111111111111'); // <-- REPLACE WITH YOUR TOKEN CA
-const TREASURY = new PublicKey('11111111111111111111111111111111'); // <-- REPLACE WITH TREASURY ADDRESS
+// Token configuration
+const TOKEN_MINT = new PublicKey('8qDiZC1fzfR9iMBMYrco3u8yLEaKUs4Ymi1GhRMVpump');
+const TREASURY = new PublicKey('HkKHpzcFuhRD6JeHDjmbKLJhFCj2jk2Jw8v9H5cjkgbQ');
 const PIXELS_PER_PLACEMENT = 5;
 
 export function useWallet() {
