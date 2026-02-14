@@ -92,7 +92,7 @@ export default function Home() {
             place pixels. burn tokens.
           </p>
 
-          <p className="text-white/40 text-xs md:text-sm mb-12 font-mono">
+          <p className="text-black text-xs md:text-sm mb-12 font-mono font-bold">
             CA: 8qDiZC1fzfR9iMBMYrco3u8yLEaKUs4Ymi1GhRMVpump
           </p>
 
